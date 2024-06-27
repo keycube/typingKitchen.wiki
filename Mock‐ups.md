@@ -1,4 +1,4 @@
-# Mock-ups ordered in user story
+# Mockups
 
 ## Main menu
 
@@ -69,5 +69,6 @@
 
 ![image](https://github.com/keycube/k3kitchen/assets/91700198/daa8064b-7b88-4df0-a6e4-0429e24216c5)
 
-[Go to top](# Mock-ups ordered in user story)
+[Back to top](#Mockups)
+
 
