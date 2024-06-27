@@ -21,7 +21,6 @@
 
 ## Gameplay
 
-![image](https://github.com/keycube/k3kitchen/assets/91700198/9dbc542f-fe4b-48d0-9eac-ed1322cda65d)
 ![image](https://github.com/keycube/k3kitchen/assets/91700198/a6808bb3-834d-497f-8b52-e74ee3b8c3ef)
 ![image](https://github.com/keycube/k3kitchen/assets/91700198/7f34332e-7a95-427f-9a68-35077b955421)
 ![image](https://github.com/keycube/k3kitchen/assets/91700198/267c9861-d989-4d61-8d81-021a8f6e460d)
