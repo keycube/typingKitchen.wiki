@@ -1,3 +1,5 @@
+[[Home]]
+
 # Goal and Rules
 
 ## Goal
