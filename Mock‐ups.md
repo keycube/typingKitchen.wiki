@@ -67,7 +67,7 @@
 
 ## Endgame
 
-![image](https://github.com/keycube/k3kitchen/assets/91700198/daa8064b-7b88-4df0-a6e4-0429e24216c5)
+![image](https://github.com/keycube/k3kitchen/assets/91700198/fc389d54-d9cd-4986-9fc9-150eeab4db7c)
 
 [Back to top](#Mockups)
 
