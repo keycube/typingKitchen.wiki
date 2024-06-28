@@ -1,6 +1,8 @@
 Welcome to the k3kitchen wiki!
 
-Score en fonction de la taille de la recette et du temps restant à la complétion
+[[Mock-ups]]
+
+[[Goal and Rules]]
 
 Moyen visuel de distinguer la longueur d'une recette en un coup d'œil
 
