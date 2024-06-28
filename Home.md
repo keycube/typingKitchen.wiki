@@ -1,6 +1,6 @@
 Welcome to the k3kitchen wiki!
 
-[[Mockups]]
+[[Mock-ups]]
 
 [[Goal and Rules]]
 
