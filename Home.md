@@ -6,5 +6,4 @@ k3kitchen is an open source, arcade typing game
 
 [[Goal and Rules]]
 
-Moyen visuel de distinguer la longueur d'une recette en un coup d'œil
 
