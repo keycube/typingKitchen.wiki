@@ -1,11 +1,18 @@
+# Home
+
 Welcome to the k3kitchen wiki!
 
-# general information about the game
+## General information about the game
 
 k3kitchen is an open source, arcade typing game 
 
+[[Goal and Rules]]
+
+## Game development information
+
 [[Mock‐ups]]
 
-[[Goal and Rules]]
+## Further development
+
 
 
