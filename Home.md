@@ -14,7 +14,7 @@ Learn more about the [[Goal and Rules]]
 
 ## Game development information
 
-[[Mock‐ups]]
+See the [[Mock‐ups]]
 
 
 
