@@ -10,7 +10,6 @@ k3kitchen is an open source, arcade typing game in which you play the role of a 
 
 Learn more about the [[Goal and Rules]]
 
-(expliquez comment tout fonctionne)
 
 
 
@@ -19,6 +18,8 @@ Learn more about the [[Goal and Rules]]
 Unity version: 2022.3.9f1
 
 See the [[Mock‐ups]]
+
+(expliquez comment tout fonctionne)
 
 
 
