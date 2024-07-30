@@ -14,6 +14,8 @@ Learn more about the [[Goal and Rules]]
 
 ## Game development information
 
+Unity version: 2022.3.9f1
+
 See the [[Mock‐ups]]
 
 
