@@ -20,5 +20,7 @@ See the [[Mock‐ups]]
 
 ## Further development
 
+Create another type of step for special actions
+
 
 
