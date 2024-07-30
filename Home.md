@@ -10,6 +10,8 @@ k3kitchen is an open source, arcade typing game in which you play the role of a 
 
 Learn more about the [[Goal and Rules]]
 
+(expliquez comment tout fonctionne)
+
 
 
 ## Game development information
