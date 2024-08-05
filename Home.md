@@ -25,7 +25,13 @@ See the [[Mock‐ups]]
 
 ## Further development
 
+### Add Recipes
+
+### Other features
+
 Create another type of step for special actions
+
+Add Highscores feature
 
 
 
