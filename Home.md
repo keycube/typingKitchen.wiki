@@ -43,5 +43,7 @@ Create another type of step for special actions
 
 Add Highscores feature
 
+Improve UI
+
 
 
