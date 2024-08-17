@@ -27,7 +27,7 @@ See the [[Mock‐ups]]
 
 ### Add Recipes
 
-[[How to add a recipe]]
+See [[How to add a recipe]]
 
 ### Other features
 
