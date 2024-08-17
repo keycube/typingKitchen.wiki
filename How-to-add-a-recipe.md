@@ -1,3 +1,5 @@
+[[Home]]
+
 # How to add a recipe
 
 1. Create a new recipe (Assets > Create > Recipe > Recipe)
