@@ -25,6 +25,18 @@ A recipe is a ScriptableObject containing a list of **steps** and a time limit
 
 A step is a ScriptableObject containing a list of words
 
+### Typing
+
+The script WordInputs detects every input from the player and send it to RecipeManger that checks if he wrote the right letter
+
+### RecipeManger
+
+This script manages the recipe process, the score a recipe gives and the stars you lose by taking too much time to prepare a recipe
+
+This script select a random recipe
+
+_We should divide this script in RecipeManager, ScoreManager and StarManager (accompanied by TimeManager) with an event manager in the future_
+
 ## Further development
 
 ### Add Recipes
