@@ -19,9 +19,11 @@ Unity version: 2022.3.9f1
 
 See the [[Mock‐ups]]
 
-(expliquez comment tout fonctionne)
+### Recipes
 
+A recipe is a ScriptableObject containing a list of **steps** and a time limit
 
+A step is a ScriptableObject containing a list of words
 
 ## Further development
 
@@ -36,6 +38,10 @@ Create another type of step for special actions
 Add Highscores feature
 
 Improve UI
+
+
+
+[[Home]]
 
 
 
