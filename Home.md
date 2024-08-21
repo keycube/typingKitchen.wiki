@@ -35,6 +35,22 @@ This script manages the recipe process, the score a recipe gives and the stars y
 
 This script select a random recipe
 
+Manages the recipe typing process:
+
+* Shows the words of the current step
+
+* Checks if the typed letter is correct
+
+* Grey it if so to show the players where they are in the step
+
+* Checks if the step is finished
+
+* Go to the next step if so and grey the line on the recipe to show the players where they are in the recipe
+
+Checks if the time limit has elapsed and make the players lose a star if so
+
+Calculates player's score
+
 _We should divide this script in RecipeManager, ScoreManager and StarManager (accompanied by TimeManager) with an event manager in the future_
 
 ## Further development
